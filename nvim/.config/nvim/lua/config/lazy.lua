@@ -27,6 +27,11 @@ require("lazy").setup({
 		-- import your plugins
 		{ import = "plugins" },
 	},
+	opts = {
+		-- this is for hot-reloading while developing my zettel plugin
+		-- TODO
+		dev = { path = vim.fn.stdpath("data") .. "/pack/dev/start", fallback = false },
+	},
 	-- Configure any other settings here. See the documentation for more details.
 	-- colorscheme that will be used when installing plugins.
 	install = { colorscheme = { "habamax" } },

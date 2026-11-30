@@ -8,6 +8,7 @@ return {
 			--"bashls",
 			"clangd",
 			"cmake",
+			"csskit",
 			--"cssls",
 			--"html",
 			--"jqls",
